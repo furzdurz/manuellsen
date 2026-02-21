@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Endless Mario Map</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game" width="800" height="400"></canvas>
+
+  <!-- Sounds (MP3) -->
+  <audio id="music" src="music.mp3" loop></audio>
+  <audio id="jumpSound" src="jump.mp3"></audio>
+  <audio id="coinSound" src="coin.mp3"></audio>
+  <audio id="gameOverSound" src="gameover.mp3"></audio>
+
+  <!-- Spieler-Bild -->
+  <img id="playerSprite" src="player.png" style="display:none;">
+
+  <!-- Gegner-Bild -->
+  <img id="enemySprite" src="enemy.png" style="display:none;">
+
+  <!-- Hintergrund-Bild -->
+  <img id="bgImage" src="background.png" style="display:none;">
+
+  <script src="game.js"></script>
+</body>
+</html>
